@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>16 May • Forever Us ♾️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+padding:60px 20px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+position:relative;
+}
+
+h1,h2{
+margin-bottom:20px;
+}
+
+.hero{
+background:linear-gradient(to bottom,#ff4f9a,#000);
+}
+
+.hero h1{
+font-size:70px;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{
+font-size:24px;
+max-width:800px;
+line-height:1.7;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px pink;
+}
+to{
+text-shadow:0 0 30px hotpink;
+}
+}
+
+.hearts{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+top:0;
+left:0;
+z-index:0;
+}
+
+.hearts span{
+position:absolute;
+bottom:-100px;
+font-size:20px;
+animation:float 10s linear infinite;
+opacity:0.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+.chat-box{
+width:90%;
+max-width:700px;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.msg{
+padding:15px 20px;
+border-radius:20px;
+max-width:80%;
+animation:fadeIn 1s ease;
+line-height:1.6;
+}
+
+.her{
+background:#ffffff22;
+align-self:flex-start;
+}
+
+.me{
+background:#ff4f9a;
+align-self:flex-end;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.memory-card{
+background:#ffffff11;
+padding:30px;
+border-radius:25px;
+margin:20px;
+max-width:300px;
+transition:0.4s;
+}
+
+.memory-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px pink;
+}
+
+.memories{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.letter{
+max-width:900px;
+background:#ffffff10;
+padding:40px;
+border-radius:30px;
+line-height:2;
+font-size:20px;
+backdrop-filter:blur(10px);
+}
+
+.lyrics{
+font-size:40px;
+max-width:900px;
+line-height:1.8;
+color:pink;
+animation:glow 2s infinite alternate;
+}
+
+.end h2{
+font-size:55px;
+}
+
+.end p{
+font-size:28px;
+max-width:900px;
+line-height:2;
+margin-top:30px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#ff4f9a;
+color:white;
+font-size:20px;
+margin-top:40px;
+cursor:pointer;
+transition:0.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px pink;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.lyrics{
+font-size:28px;
+}
+
+.end p{
+font-size:20px;
+}
+
+.letter{
+font-size:17px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+<span style="left:10%">💖</span>
+<span style="left:20%;animation-delay:2s;">🎀</span>
+<span style="left:35%;animation-delay:4s;">💗</span>
+<span style="left:50%;animation-delay:1s;">❤️</span>
+<span style="left:70%;animation-delay:3s;">💖</span>
+<span style="left:85%;animation-delay:5s;">🎀</span>
+</div>
+
+<section class="hero">
+<h1>My Princess 🎀</h1>
+
+<p>
+16 May 2025 — The day my life quietly changed forever ❤️
+</p>
+
+<br><br>
+
+<p>
+One year ago, I met someone who slowly became my comfort,
+my happiness, my peace, and my favorite part of life 🥹💗
+</p>
+
+<button onclick="document.getElementById('chat').scrollIntoView();">
+Enter Our Story ♾️
+</button>
+</section>
+
+<section id="chat">
+<h2 style="font-size:50px;color:pink;">Our First Conversation ✨</h2>
+
+<div class="chat-box">
+
+<div class="msg her">Hi 👋</div>
+<div class="msg me">Helloo :)</div>
+
+<div class="msg her">So how it's going?</div>
+<div class="msg me">All goodd , what about you?</div>
+
+<div class="msg her">
+I'm fine too but today I want to talk to someone to share what's on my mind all the overthinking and thoughts that have been going on inside me 🥺
+</div>
+
+<div class="msg me">
+Okay sure you can tell me everything I'm here for you ❤️
+</div>
+
+<div class="msg her">
+We can talk when you are free , if you are busy you can tell me
+</div>
+
+<div class="msg me">
+No but I'm having a football match today ⚽ so I have to go for now I will come back after the match
+</div>
+
+<div class="msg her">Okayy ✨</div>
+
+<div class="msg me">Hey I'm backkk 😭</div>
+
+<div class="msg her">Hey , how was your match 👀</div>
+
+<div class="msg me">
+It was good I scored a hattrick of 3 goals 😭⚽
+</div>
+
+<div class="msg her">Oh niceee ✨</div>
+
+<div class="msg her">So you like football?</div>
+
+<div class="msg me">Yeahhhh :) ❤️</div>
+
+</div>
+</section>
+
+<section>
+<h2 style="font-size:50px;color:pink;">Favorite Memories 🌸</h2>
+
+<div class="memories">
+
+<div class="memory-card">
+<h3>Late Night Talks 🌙</h3>
+<br>
+<p>
+Those random conversations somehow became my favorite part of every night 💗
+</p>
+</div>
+
+<div class="memory-card">
+<h3>Your Smile ✨</h3>
+<br>
+<p>
+Every single time you smiled, my mood instantly became better 🥹
+</p>
+</div>
+
+<div class="memory-card">
+<h3>Us ❤️</h3>
+<br>
+<p>
+No matter what happened in life, talking to you always felt like home ♾️
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 style="font-size:55px;color:pink;">
+Why You Are The One 💌
+</h2>
+
+<div class="letter">
+
+<p>
+Thiss iss for myyy Shanvii jii 💗🎀
+</p>
+
+<br>
+
+<p>
+Aap meri life maii isi date 16 May mai aayi thi aur mai aapse jhuth nahi bol raha… aapne meri life change kardii 🫠❤️
+Maine socha nahi tha mujhe kabhi koi itna pyaar de sakta hai 😭💖
+</p>
+
+<br>
+
+<p>
+Aapne mera har ek situation mai sath diya hai my princess 🎀
+Aur mai aapke sath aise hii hamesha rehna chahta hu.
+Ab toh aap meri life mai voh part ban gayii ho jiske bina meri life adhuri lagti hai 😌💗
+</p>
+
+<br>
+
+<p>
+Mai abhi sirf itna hii kar sakta hu ki ek website bana kar aapko special feel karwauu…
+Lekin in reality mai aapke liyee voh saari cheeze karna chahta hu jo aap deserve kartii hain 👑✨
+Aapki expectations se bhi zyada efforts dena chahta hu 🤭
+</p>
+
+<br>
+
+<p>
+Mai hamesha aapke face mai smile dekhna chahta hu 🥹
+Jab aap sad hoti ho ya pareshan hoti ho kisi baat se mujhe bilkul acha nahi lagta…
+Mujhe tab ye lagta hai ki kaash bas uss time mai aapke paas hota ❤️
+</p>
+
+<br>
+
+<p>
+Aur haa ye aap jaisi hain vaisi hii bahut achii hain 😭💖
+Kabhi change mat karna ye version apna.
+Mujhe toh aapki dhaant se bhi pyaar hai 🤭🎀
+Myy madam jii 💗
+</p>
+
+<br>
+
+<p>
+Mujhe mera name Shaurya kabhi itna pasand nahi aaya…
+But jab aap mera name bolti thi na toh ek alag hii level ki khushi milti thi mujhe 🫠😭
+Aur jab aap “mera Shaurya” kehti thi…
+Tab toh sach mai mai pighal hii jata tha ❤️
+</p>
+
+</div>
+</section>
+
+<section>
+<h2 style="color:pink;font-size:30px;">
+Our Song 🎵
+</h2>
+
+<br><br>
+
+<div class="lyrics">
+“Haa mere paas tum raho…  
+jaane ki baat na karo 💖”
+</div>
+
+<br>
+
+<p style="font-size:25px;color:#ccc;">
+— Jab Tak ✨
+</p>
+
+</section>
+
+<section class="end">
+<h2>Forever Us ♾️</h2>
+
+<p>
+I loveee youuuuuu sooo sooo muchhh myyy Sweetheart 💗🎀
+<br><br>
+Pleaseee hamesha mere sath rhenaa…
+mujhe chodh kaii kabhi mat jana 🥹❤️
+</p>
+
+<button>
+My Princess Forever 🎀
+</button>
+
+</section>
+
+</body>
+</html>
